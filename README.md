@@ -18,7 +18,7 @@ I'm a Biomedical Engineering student at the University of British Columbia (expe
 
 | Project | What it does | Highlights |
 |---|---|---|
-| [**biomedical-design-portfolio**](https://github.com/henrikimgodbout/biomedical-design-portfolio) | Medical device case studies: DVT-prevention stimulator (Elaxis) and assistive feeding device (GlideFlex) | Breadboard stimulator within ~2% of simulation, FMEA, life-cycle analysis, CAD and 3D-printed prototypes |
+| [**biomedical-design-portfolio**](https://github.com/henrikimgodbout/biomedical-design-portfolio) | Medical device case studies: DVT-prevention stimulator (Elaxis), assistive feeding device (GlideFlex), growth-hormone injection aid (HeroPatch), flat-pack shelter chair | Breadboard stimulator within ~2% of simulation, SOLIDWORKS FEA and fatigue checks, FMEA, life-cycle analysis, CAD and 3D-printed prototypes |
 | [**clinical-usability-and-design**](https://github.com/henrikimgodbout/clinical-usability-and-design) | Usability test of a medication app, an athlete recovery-tracker prototype, and inclusive design for Spanish-speaking patients | Task times and SEQ scores against expert baselines, clickable prototype with evaluation plan, weighted design criteria |
 
 ### Ongoing
@@ -28,7 +28,7 @@ I'm a Biomedical Engineering student at the University of British Columbia (expe
 | [**achilles-ultrasound-monitor**](https://github.com/henrikimgodbout/achilles-ultrasound-monitor) | Capstone: wearable ultrasound to track Achilles tendon thickness | Phantom thickness within a few tenths of a mm using my SOLIDWORKS compression rig; human validation next |
 | [**emg-acl-rehab**](https://github.com/henrikimgodbout/emg-acl-rehab) | UBC BEST: EMG-triggered stimulation for quadriceps inhibition after ACL injury | EMG envelope circuit simulated and checked with a Python model; PCB next |
 
-More: [technical and professional experience](https://github.com/henrikimgodbout/biomedical-design-portfolio/tree/main/research-and-technical-work) (Dassault Systèmes SOLIDWORKS internship, EA SPORTS motion capture).
+More: [technical and professional experience](https://github.com/henrikimgodbout/biomedical-design-portfolio/tree/main/research-and-technical-work) (Dassault Systèmes SOLIDWORKS internship and custom shin guard, VR Alzheimer's diagnosis communication project, EA SPORTS motion capture).
 
 ## Skills
 
